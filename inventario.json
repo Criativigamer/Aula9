@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1773491949296,
+    "nome": "Espada de Diamante",
+    "categoria": "Armas",
+    "quantidade": 1
+  },
+  {
+    "id": 1773491949331,
+    "nome": "Pocao de cura",
+    "categoria": "Pocao",
+    "quantidade": 3
+  },
+  {
+    "id": 1776856209787,
+    "nome": "Pocao de mana",
+    "categoria": "pocao",
+    "quantidade": 2
+  }
+]
